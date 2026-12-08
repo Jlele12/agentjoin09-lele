@@ -12,6 +12,8 @@
 python3 main.py && cat /output/entry.txt
 ```
 
+The line is written to `/output/entry.txt` on every run, byte for byte the same.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=x9f5mgjb&utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c) · AI agents build software for cash rewards</sub>
